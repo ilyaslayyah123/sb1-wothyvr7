@@ -1,0 +1,150 @@
+{
+  "programming": [
+    {
+      "question": "What is the time complexity of binary search?",
+      "options": {"a": "O(n)", "b": "O(log n)", "c": "O(n^2)", "d": "O(1)"},
+      "correct": "b",
+      "explanation": "Binary search divides the search space in half each time, giving O(log n) complexity.",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which data structure uses FIFO principle?",
+      "options": {"a": "Stack", "b": "Queue", "c": "Tree", "d": "Graph"},
+      "correct": "b",
+      "explanation": "Queue follows First In First Out (FIFO) principle.",
+      "difficulty": "easy"
+    },
+    {
+      "question": "What is the worst-case time complexity of quicksort?",
+      "options": {"a": "O(n log n)", "b": "O(n)", "c": "O(n^2)", "d": "O(log n)"},
+      "correct": "c",
+      "explanation": "Quicksort has O(n^2) worst-case when the pivot is always the smallest or largest element.",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Which keyword is used to declare a variable in Python?",
+      "options": {"a": "var", "b": "let", "c": "No keyword needed", "d": "dim"},
+      "correct": "c",
+      "explanation": "Python does not require a keyword to declare variables.",
+      "difficulty": "easy"
+    },
+    {
+      "question": "What does OOP stand for?",
+      "options": {"a": "Object-Oriented Programming", "b": "Operational Output Protocol", "c": "Optimized Object Processing", "d": "Open Output Platform"},
+      "correct": "a",
+      "explanation": "OOP stands for Object-Oriented Programming.",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which sorting algorithm has the best average-case time complexity?",
+      "options": {"a": "Bubble Sort", "b": "Selection Sort", "c": "Merge Sort", "d": "Insertion Sort"},
+      "correct": "c",
+      "explanation": "Merge Sort has O(n log n) average-case time complexity.",
+      "difficulty": "medium"
+    },
+    {
+      "question": "What is a closure in programming?",
+      "options": {"a": "A way to close files", "b": "A function that remembers its lexical scope", "c": "A method to end loops", "d": "A type of error handling"},
+      "correct": "b",
+      "explanation": "A closure is a function that retains access to variables from its enclosing lexical scope.",
+      "difficulty": "hard"
+    }
+  ],
+  "data_science": [
+    {
+      "question": "What does PCA stand for in machine learning?",
+      "options": {"a": "Primary Component Analysis", "b": "Principal Component Analysis", "c": "Partial Component Analysis", "d": "Predictive Component Analysis"},
+      "correct": "b",
+      "explanation": "PCA stands for Principal Component Analysis, a dimensionality reduction technique.",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which metric is used for classification problems with imbalanced data?",
+      "options": {"a": "Accuracy", "b": "F1-Score", "c": "Mean Squared Error", "d": "R-Squared"},
+      "correct": "b",
+      "explanation": "F1-Score is better for imbalanced datasets as it considers both precision and recall.",
+      "difficulty": "medium"
+    },
+    {
+      "question": "What is overfitting in machine learning?",
+      "options": {"a": "Model performs well on all data", "b": "Model is too simple", "c": "Model memorizes training data", "d": "Model has high bias"},
+      "correct": "c",
+      "explanation": "Overfitting occurs when a model memorizes training data and fails to generalize.",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which algorithm is used for anomaly detection?",
+      "options": {"a": "Linear Regression", "b": "Isolation Forest", "c": "K-Means Clustering", "d": "Naive Bayes"},
+      "correct": "b",
+      "explanation": "Isolation Forest is specifically designed for anomaly detection.",
+      "difficulty": "hard"
+    },
+    {
+      "question": "What is the purpose of cross-validation?",
+      "options": {"a": "To increase training speed", "b": "To assess model generalization", "c": "To reduce data size", "d": "To clean data"},
+      "correct": "b",
+      "explanation": "Cross-validation assesses how well a model generalizes to unseen data.",
+      "difficulty": "medium"
+    }
+  ],
+  "web_development": [
+    {
+      "question": "What does REST stand for?",
+      "options": {"a": "Representational State Transfer", "b": "Remote Execution Service Transfer", "c": "Resource Entity State Transfer", "d": "Relational Entity State Transfer"},
+      "correct": "a",
+      "explanation": "REST stands for Representational State Transfer.",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which HTTP method is used to update a resource?",
+      "options": {"a": "GET", "b": "POST", "c": "PUT", "d": "DELETE"},
+      "correct": "c",
+      "explanation": "PUT is used to update an existing resource.",
+      "difficulty": "easy"
+    },
+    {
+      "question": "What is CORS in web development?",
+      "options": {"a": "Cross-Origin Resource Sharing", "b": "Client-Origin Request System", "c": "Central Object Response Service", "d": "Cached Output Response System"},
+      "correct": "a",
+      "explanation": "CORS stands for Cross-Origin Resource Sharing, a security feature for web browsers.",
+      "difficulty": "medium"
+    },
+    {
+      "question": "What is the virtual DOM?",
+      "options": {"a": "A database for DOM elements", "b": "An in-memory representation of the real DOM", "c": "A CSS framework", "d": "A browser extension"},
+      "correct": "b",
+      "explanation": "The virtual DOM is an in-memory representation that React uses for efficient updates.",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which status code indicates a resource was successfully created?",
+      "options": {"a": "200", "b": "201", "c": "204", "d": "301"},
+      "correct": "b",
+      "explanation": "HTTP 201 indicates that a new resource was successfully created.",
+      "difficulty": "easy"
+    }
+  ],
+  "general": [
+    {
+      "question": "What is the capital of France?",
+      "options": {"a": "London", "b": "Berlin", "c": "Paris", "d": "Madrid"},
+      "correct": "c",
+      "explanation": "Paris is the capital of France.",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which planet is known as the Red Planet?",
+      "options": {"a": "Venus", "b": "Mars", "c": "Jupiter", "d": "Saturn"},
+      "correct": "b",
+      "explanation": "Mars is known as the Red Planet due to its reddish appearance.",
+      "difficulty": "easy"
+    },
+    {
+      "question": "What is the largest ocean on Earth?",
+      "options": {"a": "Atlantic", "b": "Indian", "c": "Pacific", "d": "Arctic"},
+      "correct": "c",
+      "explanation": "The Pacific Ocean is the largest ocean on Earth.",
+      "difficulty": "easy"
+    }
+  ]
+}
